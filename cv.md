@@ -95,7 +95,6 @@ nav_order: 2
 <ul>
   <li>(08/2021-07/2026) Graduate Student Researcher and Fellow (Advisor: <a href="https://apte.berkeley.edu/">Joshua Apte</a>)</li>
   <li>(01/2025-07/2026) Graduate Student Researcher (Advisor: <a href="https://sites.google.com/berkeley.edu/shelab/home">Rachel Morello-Frosch</a>)</li>
-  </li>
 </ul>
 
 <h4>Massachusetts Institute of Technology</h4>
