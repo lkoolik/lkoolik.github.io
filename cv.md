@@ -44,34 +44,37 @@ nav_order: 2
 <h3>Mentorship & Service</h3>
 <h4>Undergraduate Research Supervision</h4>
 <ul>
-  <li>(12/2024-06/2026) Meghana Raj: <em>Comparing Methodologies for Air Pollution Health Impact Assessments in Open-Source Modeling for Equity in California</em> </li>
-  <li>(12/2024-06/2025) Benjamin Salop: <em>Future-Proofing Open-Source, Accessible Air Pollution Modeling Pipelines for Increased Usability</em> </li>
-  <li>(04/2024-09/2024) Amy Yao: <em>Developing Automated Techniques for Processing Complex Population Data</em> </li>
-  <li>(01/2023-06/2024) Clara Rong: <em>Decomposing California's Agricultural Sector for Insights Towards Equitable Air Quality</em> (<a href="https://agu.confex.com/agu/fm23/meetingapp.cgi/Paper/1324285">abstract</a>, <a href="https://agu23.ipostersessions.com/?s=9B-D2-A7-D7-94-1B-81-68-0A-CA-BD-01-52-8E-76-C2">iPoster</a>) </li>
-  <li>(09/2022-05/2023) Thomas Le: <em>Increasing Accessibility for Modeling Point Source Emissions</em></li>
+  <li>(09/2026-present; Northwestern) Cole Yagi: <em>Application of Morbidity Methodologies for Urban-Scale Health Impact Assessment in the Chicago metropolitan area</em> </li>
+  <li>(12/2024-06/2026; UC Berkeley) Meghana Raj: <em>Comparing Methodologies for Air Pollution Health Impact Assessments in Open-Source Modeling for Equity in California</em> </li>
+  <li>(12/2024-06/2025; UC Berkeley) Benjamin Salop: <em>Future-Proofing Open-Source, Accessible Air Pollution Modeling Pipelines for Increased Usability</em> </li>
+  <li>(04/2024-09/2024; UC Berkeley) Amy Yao: <em>Developing Automated Techniques for Processing Complex Population Data</em> </li>
+  <li>(01/2023-06/2024; UC Berkeley) Clara Rong: <em>Decomposing California's Agricultural Sector for Insights Towards Equitable Air Quality</em> (<a href="https://agu.confex.com/agu/fm23/meetingapp.cgi/Paper/1324285">abstract</a>, <a href="https://agu23.ipostersessions.com/?s=9B-D2-A7-D7-94-1B-81-68-0A-CA-BD-01-52-8E-76-C2">iPoster</a>) </li>
+  <li>(09/2022-05/2023; UC Berkeley) Thomas Le: <em>Increasing Accessibility for Modeling Point Source Emissions</em></li>
 </ul>
 
 <h4>Other Mentorship</h4>
 <ul>
   <li>(09/2022-present) MIT Terrascope Alumni Mentor (<a href="https://terrascope.mit.edu/community/mentors/">link</a>): provide support and guidance for undergraduate program that challenges freshmen to develop engineering solutions to global environmental problems.</li>
-  <li>(09/2022-present) GWE x SWE Mentoring: provide research and career advice to undergraduate women and non-binary engineers.</li>
+  <li>(09/2022-06/2026) UC Berkeley GWE x SWE Mentoring: provide research and career advice to undergraduate women and non-binary engineers.</li>
 </ul>
 
 <h4>Volunteering</h4>
 <ul>
-  <li>(05/2024-present) Wildfire Smoke Filtration Workshops for La Clinica de la Raza (<a href="https://laclinica.org/">link</a>) and Stockton Unified School District: coordinated educational materials and in-person workshop about wildfire smoke, health effects of air pollution, and how to build low-cost filters </li>
-  <li>(09/2021-present) Community Resources for Science (<a href="https://crscience.org/">link</a>): wildfire smoke outreach participant and 2023-2024 coordinator</li>
+  <li>(05/2024-07/2026) Wildfire Smoke Filtration Workshops for La Clinica de la Raza (<a href="https://laclinica.org/">link</a>) and Stockton Unified School District: coordinated educational materials and in-person workshop about wildfire smoke, health effects of air pollution, and how to build low-cost filters </li>
+  <li>(09/2021-07/2026) Community Resources for Science (<a href="https://crscience.org/">link</a>): wildfire smoke outreach participant and 2023-2024 coordinator</li>
 </ul>
 
 <h4>Academic Service </h4>
 <ul>
+  <li>Early career session convener for AGU 2026.</li>
   <li>American Geophysical Union Geohealth Early Career Committee.</li>
   <li>Early career session convener for AGU 2024.</li>
-  <li>Peer review for <i>Environmental Science & Technology</i> and <i>GeoHealth</i>. </li>
+  <li>Peer review for <i>Environmental Science & Technology</i>, <i>GeoHealth</i>, and <i>Nature Sustainability</i>. </li>
 </ul>
 
 <h4>Teaching Experience </h4>
 <ul>
+  <li>Engineering discipline leader for the Spring 2026 UC Berkeley Graduate Student Instructor Teaching Conference. </li>
   <li>Engineering discipline leader for the Fall 2025 UC Berkeley Graduate Student Instructor Teaching Conference. </li>
   <li>Graduate student instructor for graduate-level course at UC Berkeley on Exposure Assessments (PBHLTH 270A) in Fall 2022. </li>
   <li>Teaching Assistant for MIT’s Discover Earth, Atmospheric, and Planetary Sciences Extreme Weather Freshman Program in Fall 2017 and 2018. </li>
@@ -82,40 +85,21 @@ nav_order: 2
 
 <hr>
 
-<h3>Research Experience</h3>
-<h4>Apte Group Laboratory</h4>
-<i> University of California, Berkeley </i> 
-
-<b> Graduate Student Researcher and PhD Candidate </b> (08/2021-07/2026)
+<h3>Research Appointments</h3>
+<h4> Northwestern University </h4> 
 <ul>
-  <li>Identifies critical policy strategies for mitigating exposure disparities.</li>
-  <li>Develops computational pipelines for estimating PM<sub>2.5</sub> exposure disparities associated with changes in emissions.</li>
-  <li>Coordinates with California Office of Environmental Health Hazard Assessments and environmental justice groups to provide useful tools for iterating through emissions scenarios.</li>
+  <li>(09/2026-present) Postdoctoral Scholar (Mentor: <a href="https://sites.northwestern.edu/danethan/">Daniel Horton</a>)</li>
 </ul>
 
-<h4>Cziczo Group Laboratory</h4>
-<i> Massachusetts Institute of Technology </i>
-
-<b> Graduate Research Fellow </b> (02/2017-01/2018)
+<h4> University of California, Berkeley </h4> 
 <ul>
-  <li>Designed and constructed a first of its kind comprehensive phase-separation inlet system for studying the aerosols that activate water droplet and ice crystal nucleation in mixed-phase clouds.</li>
-  <li>Demonstrated proof of concept during a field campaign at the summit of Mt. Washington by measuring mixed-phase clouds using the inlet.</li>
-  <li>Constructed 3D models of individual unique instrument components and fabricated them using a stereolithographic 3D printer.</li>
-  <li>Wrote computational pipelines in Matlab for analyzing large amounts of particle concentration data collected through laboratory and field studies.</li>
-  <li>Developed computational models for understanding droplet evaporation and breakup to inform air flows through the instrument.</li>
+  <li>(08/2021-07/2026) Graduate Student Researcher and Fellow (Advisor: <a href="https://apte.berkeley.edu/">Joshua Apte</a>)</li>
+  <li>(01/2025-07/2026) Graduate Student Researcher (Advisor: <a href="https://sites.google.com/berkeley.edu/shelab/home">Rachel Morello-Frosch</a>)</li>
+  </li>
 </ul>
 
-<b> Undergraduate Researcher </b> (09/2015-12/2016)
+<h4>Massachusetts Institute of Technology</h4>
 <ul>
-  <li>Designed and tested the first 3D printed prototype of both an aerosol size-selecting device and a particle concentrator to allow for a more thorough investigation of cloud nucleating particle properties.</li>
-  <li>Investigated an important unknown in the climate system by testing affinity for contact freezing of super-cooled atmospheric water droplets under various atmospheric conditions simulated in a chamber.</li>
-</ul>
-
-<h4>Selin Group Laboratory</h4>
-<i> Massachusetts Institute of Technology </i>
-
-<b> Undergraduate Researcher </b> (08/2014-12/2014)
-<ul>
-  <li>Compared levels of ozone and particulate matter in different policy scenarios with overall costs of implementation, contributing to a report to the EPA that advises them on which policy to pursue.</li>
-  <li>Performed BenMAP simulations, contributing to results published in a paper entitled “U.S. Air Quality and Health Benefits from Avoided Climate Change under Greenhouse Gas Mitigation” (Garcia-Menendez 2015).</li>
+  <li>(08/2015-01/2018) Undergraduate and Graduate Research Fellow (Advisor: <a href="https://geosci.uchicago.edu/people/daniel-j-cziczo/">Daniel Cziczo</a>, Postdoc Mentor: <a href="https://usys.ethz.ch/en/people/profile.MjQ0MDkw.TGlzdC82MzcsMzIwMTk3MjIy.html">Michael Rösch</a>)</li>
+  <li>(08/2014-12/2014) Undergraduate Research Fellow (Advisor: <a href="mit.edu/selin">Noelle Selin</a>, Graduate Student Mentor: <a href="https://uwaterloo.ca/civil-environmental-engineering/profile/rsaari">Rebecca Saari</a>)</li>
 </ul>
